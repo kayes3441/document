@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<projectDocumentation>
+  <projectName>Booking Service</projectName>
+  <version>1.0.0</version>
+  <modules>
+    <module name="Booking">
+      <description>Handles booking creation, update, and reporting.</description>
+      <endpoint path="/api/bookings" method="POST">
+        <summary>Create a booking</summary>
+        <request>
+          <field name="date" type="string" required="true">ISO date</field>
+          <field name="slot_id" type="integer" required="true">Schedule slot ID</field>
+        </request>
+        <response code="201">Booking created</response>
+      </endpoint>
+    </module>
+  </modules>
+</projectDocumentation>
